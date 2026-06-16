@@ -1,0 +1,50 @@
+# Build output
+build/
+# Runtime directories
+.primagen/
+tmp/
+
+*.o
+*.so
+*.dylib
+*.a
+*.lib
+*.dll
+*.exe
+
+# Plugin build artifacts
+**/*.so
+**/*.dylib
+
+# Test artifacts
+tests/test_llm_provider_registry
+tests/test_config_provider
+tests/test_ft_integration
+tests/test_runtime_fixes
+tests/run_*
+tests/ut_*
+!tests/ut_test.h
+tests/*.dSYM/
+unit_tests
+*.out
+
+# macOS
+.DS_Store
+*.dSYM/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Dependencies
+mcp-servers/
+
+# Logs
+*.log
+logs/
+
+# Local worktrees
+.worktrees/
